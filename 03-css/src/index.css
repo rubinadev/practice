@@ -1,0 +1,15 @@
+* {
+  mrgin: 0;
+  padding: 0;
+  box-sizing: aborder-box;
+  font-family: "helvetica neue";
+  color: black;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: rgba(224, 193, 193, 0.977);
+}
